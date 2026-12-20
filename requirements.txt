@@ -1,0 +1,8 @@
+huggingface-hub
+jupyterlab
+protobuf
+python-dotenv
+sacremoses
+sentencepiece
+torch
+transformers>=4.53,<5
